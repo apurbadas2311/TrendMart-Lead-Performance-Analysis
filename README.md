@@ -33,4 +33,6 @@ Contribution
 
 This project is a static analysis based on a provided dataset. Future enhancements could include dynamic dashboards or integration with other data sources.
 
+![image alt](https://github.com/apurbadas2311/TrendMart-Lead-Performance-Analysis/blob/main/Trendmart_Dashboard.png?raw=true)
+
 
