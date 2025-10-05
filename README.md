@@ -1,4 +1,4 @@
-TrendMart Lead Performance Analysis
+# TrendMart Lead Performance Analysis
 
 This repository contains a comprehensive lead performance analysis for Apurba TrendMart, focusing on understanding lead generation trends, ad effectiveness, and overall performance across different weeks and ad campaigns. The analysis is presented through a Google Sheets-based dashboard, offering insights for strategic decision-making in marketing and lead generation efforts.
 
